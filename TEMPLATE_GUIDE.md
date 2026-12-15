@@ -34,7 +34,7 @@
 ## 3. 포트폴리오 쓰기
 
 - [ ] `README.md` 의 대괄호 `[ ]` 부분을 모두 내 내용으로 바꿉니다.
-- [ ] 대표 사진(`docs/images/demo.png`)과 구조도(`docs/images/architecture.png`)를 넣습니다.
+- [ ] `docs/images/` 의 회색 자리 표시 그림(`demo.png`, `feature-1.png`, `feature-2.png`, `architecture.png`)을 같은 이름의 내 그림으로 덮어씁니다. 쓰지 않는 그림은 파일과 `README.md` 의 그림 줄을 함께 지웁니다.
 - [ ] 쓰지 않는 폴더와 파일을 지웁니다. 소프트웨어 프로젝트는 `hardware/`, 키를 쓰지 않으면 `.env.example`.
 - [ ] 구글 문서나 노션에 쓴 보고서는 PDF로 내보내 `docs/` 에 넣습니다. 링크만 걸면 나중에 열리지 않을 수 있습니다.
 - [ ] 영상은 저장소에 올리지 않고 유튜브 같은 곳에 올려 링크를 겁니다. 짧은 장면은 GIF로 넣습니다.

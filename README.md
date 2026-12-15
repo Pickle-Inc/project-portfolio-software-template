@@ -9,10 +9,14 @@
 
 > [One-line description: what it does and who it is for.]
 
-<!-- 대표 사진이나 스크린샷 한 장. 파일은 docs/images/ 에 넣습니다. -->
+<!--
+  대표 사진이나 스크린샷 한 장.
+  docs/images/ 의 회색 그림을 같은 이름의 내 그림으로 덮어씁니다.
+  파일 이름이나 형식(jpg, gif)이 다르면 아래 경로도 함께 고칩니다.
+-->
 ![Demo](docs/images/demo.png)
 
-| | |
+| Item | Detail |
 |---|---|
 | **Live / Demo** | [link to the deployed site or a demo video] |
 | **Period** | [e.g. Jun 2026 – Aug 2026 (11 weeks)] |
