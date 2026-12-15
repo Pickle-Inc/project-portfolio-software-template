@@ -2,17 +2,12 @@
 .env
 .env.*
 !.env.example
-secrets.h
 
 # 운영체제, 편집기
 .DS_Store
 Thumbs.db
 .vscode/*
 !.vscode/extensions.json
-
-# PlatformIO / Arduino
-.pio/
-build/
 
 # Node.js
 node_modules/

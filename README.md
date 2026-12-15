@@ -20,7 +20,7 @@
 |---|---|
 | **Live / Demo** | [link to the deployed site or a demo video] |
 | **Period** | [e.g. Jun 2026 – Aug 2026 (11 weeks)] |
-| **Built with** | [e.g. HTML, CSS, JavaScript, Supabase, Gemini API / Arduino Nano, HC-05, C++] |
+| **Built with** | [e.g. HTML, CSS, JavaScript, Supabase, Gemini API] |
 | **Made by** | [your name or GitHub ID] |
 
 ## Why
@@ -42,22 +42,15 @@
 
 ## How It Works
 
-<!--
-  전체 구조를 그림 한 장으로 보여 줍니다.
-  - 소프트웨어: 화면, 서버, 데이터베이스, 외부 API 가 어떻게 이어지는지
-  - 하드웨어: 입력(센서, 버튼) → 보드 → 출력(모터, LED) 과 전원
--->
+<!-- 전체 구조를 그림 한 장으로 보여 줍니다. 화면, 서버, 데이터베이스, 외부 API 가 어떻게 이어지는지 그립니다. -->
 
 ![Architecture](docs/images/architecture.png)
 
 | Part | What I used | What it does |
 |---|---|---|
-| [e.g. Front-end / Controller board] | [e.g. HTML, CSS, JS / Arduino Nano] | [role in the project] |
-| [e.g. Database / Sensor] | [e.g. Supabase / HC-SR04] | [role in the project] |
-| [e.g. AI / Actuator] | [e.g. Gemini API / SG90 servo] | [role in the project] |
-
-<!-- 하드웨어 프로젝트라면 부품 목록과 회로도를 연결합니다. 아니면 이 줄을 지웁니다. -->
-Parts and wiring: [hardware/BOM.md](hardware/BOM.md)
+| [e.g. Front-end] | [e.g. HTML, CSS, JavaScript] | [role in the project] |
+| [e.g. Database] | [e.g. Supabase] | [role in the project] |
+| [e.g. AI] | [e.g. Gemini API] | [role in the project] |
 
 ## Process
 
@@ -102,11 +95,7 @@ Full troubleshooting notes: [docs/troubleshooting.md](docs/troubleshooting.md)
 
 ## How to Run
 
-<!--
-  다른 사람이 이 프로젝트를 실행해 보는 방법.
-  - 소프트웨어: 설치와 실행 명령, 필요한 키 이름(.env.example 참고)
-  - 하드웨어: 필요한 부품, 배선, 업로드 방법
--->
+<!-- 다른 사람이 이 프로젝트를 실행해 보는 방법. 설치와 실행 명령, 필요한 키 이름(.env.example 참고)을 적습니다. -->
 
 1. [Step 1]
 2. [Step 2]
