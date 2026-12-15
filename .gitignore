@@ -1,0 +1,25 @@
+# 비밀 값 (API 키, 비밀번호) — 절대 올리지 않습니다
+.env
+.env.*
+!.env.example
+secrets.h
+
+# 운영체제, 편집기
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# PlatformIO / Arduino
+.pio/
+build/
+
+# Node.js
+node_modules/
+dist/
+.vercel/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
